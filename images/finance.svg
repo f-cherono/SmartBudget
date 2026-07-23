@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Finance planning illustration">
+  <rect width="400" height="300" rx="20" fill="#fef3c7"/>
+  <rect x="70" y="80" width="260" height="140" rx="16" fill="#ffffff" stroke="#f59e0b" stroke-width="3"/>
+  <path d="M120 190V132L175 100L230 132V190Z" fill="#16a34a"/>
+  <rect x="140" y="160" width="90" height="30" rx="8" fill="#2f6fed"/>
+  <circle cx="285" cy="120" r="25" fill="#2f6fed"/>
+</svg>

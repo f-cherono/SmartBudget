@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Budget illustration">
+  <rect width="400" height="300" rx="20" fill="#eff6ff"/>
+  <rect x="70" y="80" width="260" height="140" rx="16" fill="#ffffff" stroke="#2f6fed" stroke-width="3"/>
+  <rect x="95" y="110" width="90" height="12" rx="6" fill="#16a34a"/>
+  <rect x="95" y="138" width="130" height="12" rx="6" fill="#2f6fed"/>
+  <rect x="95" y="166" width="70" height="12" rx="6" fill="#f59e0b"/>
+  <circle cx="280" cy="140" r="40" fill="#dbeafe"/>
+  <path d="M280 110v60M250 140h60" stroke="#2f6fed" stroke-width="8" stroke-linecap="round"/>
+</svg>

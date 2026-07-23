@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Savings illustration">
+  <rect width="400" height="300" rx="20" fill="#ecfdf5"/>
+  <rect x="90" y="90" width="220" height="120" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+  <path d="M140 170c20-50 100-58 120-20" stroke="#16a34a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="160" cy="145" r="10" fill="#2f6fed"/>
+  <circle cx="240" cy="132" r="10" fill="#f59e0b"/>
+  <rect x="132" y="190" width="140" height="10" rx="5" fill="#2f6fed"/>
+</svg>
